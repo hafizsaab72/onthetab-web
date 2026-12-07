@@ -28,7 +28,7 @@
     </header>
     <main class="wrap page prose">
       <h1>Privacy policy</h1>
-      <p class="meta">Last updated 4 November 2026</p>
+      <p class="meta">Last updated 8 December 2026</p>
       <p>
         OnTheTab is a group expense app. This page explains what we collect so the product can work, and what we do not do with it.
       </p>
@@ -44,6 +44,8 @@
         <li><strong>Expenses and groups.</strong> Amounts, currencies, split details, notes, who paid, and who is in a group or friend pair. That is the product.</li>
         <li><strong>Receipt photos.</strong> Only if you attach one. Photos are stored so people on that expense can view them.</li>
         <li><strong>Contacts and camera.</strong> Used on your device to find friends already on OnTheTab, photograph receipts, or scan a friend QR code. We do not sell your address book.</li>
+        <li><strong>AI requests (Pro).</strong> Only when you use an AI feature: the receipt photo you scan, the text you type or say for a quick expense, or your assistant messages and photos, plus the names, groups and balances the assistant needs to answer. Emails and phone numbers are not sent. Assistant chats are saved to your account so you can reopen them.</li>
+        <li><strong>Purchases.</strong> If you buy Pro or a trip pass, the App Store or Google Play handles payment. We receive the product, dates and status, never your card details.</li>
         <li><strong>Device signals.</strong> Crash reports and, if enabled, product analytics so we can fix bugs and see which screens fail. Push tokens are stored only so we can send the notifications you allow.</li>
       </ul>
 
@@ -59,25 +61,38 @@
         We use this only to create and sign in to your OnTheTab account and to show your name to people you share expenses with. We do not get your Google or Apple password, and we do not post anything to those accounts. If your Google or Apple email matches an existing OnTheTab account, both sign-ins open the same account.
       </p>
 
+      <h2>AI features</h2>
+      <p>
+        Receipt scanning, quick expense entry and the assistant are Pro features run by Google Gemini (Google LLC) through its API. We send only what that request needs, and Google processes it to return an answer under the Gemini API terms. The app shows what is sent before you use the assistant. If you never use these features, nothing is sent.
+      </p>
+
       <h2>Why we use it</h2>
       <p>
-        To run your account, show balances, sync groups with people you invite, send optional notifications, improve reliability, and provide Pro features if you are on the allowlist.
+        To run your account, show balances, sync groups with people you invite, send optional notifications, improve reliability, and provide Pro features to people who buy Pro or a trip pass.
       </p>
 
       <h2>Who can see it</h2>
       <p>
-        People you add to a group or a 1:1 expense can see that shared activity. We use hosted infrastructure (database, auth, and file storage) to keep the app online. We do not sell personal data.
-      </p>
+        People you add to a group or a 1:1 expense can see that shared activity. We do not sell personal data. We use these service providers, each only for the job listed:</p>
+      <ul>
+        <li><strong>Supabase:</strong> database, sign-in and file storage.</li>
+        <li><strong>Google Gemini:</strong> the AI features above.</li>
+        <li><strong>RevenueCat:</strong> checks Pro purchases with the App Store and Google Play, using an account ID, not your name or email.</li>
+        <li><strong>Brevo:</strong> sign-in emails and the activity emails you allow.</li>
+        <li><strong>Sentry:</strong> crash and error reports.</li>
+        <li><strong>Expo, Apple and Google:</strong> push notifications.</li>
+      </ul>
 
       <h2>How long we keep it</h2>
       <p>
-        While your account is open. If you ask us to delete the account, we remove or de-identify personal data that is not required for a legal record of a shared expense with someone else still using the app.
+        While your account is open. When you delete your account we delete your sign-in, profile details, devices, settings, reminders, payment handles, assistant chats, AI usage and the files nobody else uses. Expenses you shared stay with the other people in them, shown under "Deleted user", so their balances stay correct.
       </p>
 
       <h2>Your choices</h2>
       <ul>
         <li>You can decline contacts, camera, photos, or notifications in system settings. Core splitting still works without them.</li>
-        <li>You can email <a href="mailto:hello@onthetab.in">hello@onthetab.in</a> to export or delete your account, including one that signs in with Google or Apple. See <a href="support.html">Support</a>.</li>
+        <li>You can delete your account in the app: Account → Delete account. It works for every sign-in method. Deleting your account does not cancel a Pro subscription; cancel that in the App Store or Google Play.</li>
+        <li>Pro members can export their data in the app. Anyone can email <a href="mailto:hello@onthetab.in">hello@onthetab.in</a> for a copy of their data or help deleting it. See <a href="support.html">Support</a>.</li>
       </ul>
 
       <h2>Children</h2>
